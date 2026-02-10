@@ -1,4 +1,4 @@
-const API = "http://127.0.0.1:8000";
+const API = "https://hrms-lite-q9n6.onrender.com";
 
 async function request(url, method, data) {
   const res = await fetch(API + url, {
