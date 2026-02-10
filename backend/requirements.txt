@@ -3,4 +3,3 @@ uvicorn
 motor
 pydantic[email]
 python-dotenv
-bson
